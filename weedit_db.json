@@ -1,0 +1,110 @@
+[
+  {
+    "path": "D:\\Oidasheim\\repos\\WE.ED.CUT.IT.CLAW2\\vidz\\grok-video-006ec40d-e251-4e12-86b1-2f15388f0e48(1).mp4",
+    "duration": 6.041666666666667,
+    "motion_score": 30.318822139280112,
+    "shot_scale": "medium",
+    "camera_movement": "static",
+    "brightness": 70.66827592103401,
+    "dominant_colors": [
+      [
+        216,
+        173,
+        153
+      ],
+      [
+        94,
+        89,
+        120
+      ],
+      [
+        32,
+        31,
+        26
+      ]
+    ],
+    "vector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4000000059604645,
+      0.6063764691352844
+    ]
+  },
+  {
+    "path": "D:\\Oidasheim\\repos\\WE.ED.CUT.IT.CLAW2\\vidz\\grok-video-006ec40d-e251-4e12-86b1-2f15388f0e48(2).mp4",
+    "duration": 6.0419921875,
+    "motion_score": 50.0,
+    "shot_scale": "medium",
+    "camera_movement": "static",
+    "brightness": 71.02816718764741,
+    "dominant_colors": [
+      [
+        220,
+        176,
+        153
+      ],
+      [
+        94,
+        90,
+        122
+      ],
+      [
+        32,
+        31,
+        26
+      ]
+    ],
+    "vector": [
+      0.5657631754875183,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4000000059604645,
+      1.0
+    ]
+  },
+  {
+    "path": "D:\\Oidasheim\\repos\\WE.ED.CUT.IT.CLAW2\\vidz\\grok-video-006ec40d-e251-4e12-86b1-2f15388f0e48.mp4",
+    "duration": 6.0419921875,
+    "motion_score": 50.0,
+    "shot_scale": "medium",
+    "camera_movement": "static",
+    "brightness": 56.81678201396586,
+    "dominant_colors": [
+      [
+        94,
+        88,
+        118
+      ],
+      [
+        30,
+        30,
+        25
+      ],
+      [
+        219,
+        176,
+        154
+      ]
+    ],
+    "vector": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4000000059604645,
+      1.0
+    ]
+  }
+]
